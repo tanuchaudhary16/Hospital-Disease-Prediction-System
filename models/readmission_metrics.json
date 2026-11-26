@@ -1,0 +1,675 @@
+{
+  "task": "readmission",
+  "name": "30-Day Hospital Readmission",
+  "model": "XGBoost classifier + SMOTE (training only) + sigmoid calibration",
+  "decision_threshold": 0.1188,
+  "high_risk_threshold": 0.5594,
+  "test": {
+    "n": 14859,
+    "accuracy": 0.6718,
+    "precision": 0.1805,
+    "recall": 0.5372,
+    "f1": 0.2702,
+    "roc_auc": 0.6607,
+    "pr_auc": 0.2084,
+    "prevalence": 0.1131,
+    "confusion_matrix": {
+      "tn": 9079,
+      "fp": 4099,
+      "fn": 778,
+      "tp": 903
+    }
+  },
+  "curves": {
+    "roc": [
+      {
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "x": 0.0039,
+        "y": 0.0286
+      },
+      {
+        "x": 0.0108,
+        "y": 0.047
+      },
+      {
+        "x": 0.0161,
+        "y": 0.066
+      },
+      {
+        "x": 0.0243,
+        "y": 0.0857
+      },
+      {
+        "x": 0.0338,
+        "y": 0.1053
+      },
+      {
+        "x": 0.0408,
+        "y": 0.1231
+      },
+      {
+        "x": 0.0497,
+        "y": 0.1422
+      },
+      {
+        "x": 0.057,
+        "y": 0.1606
+      },
+      {
+        "x": 0.0626,
+        "y": 0.1791
+      },
+      {
+        "x": 0.0748,
+        "y": 0.2005
+      },
+      {
+        "x": 0.0829,
+        "y": 0.2159
+      },
+      {
+        "x": 0.0931,
+        "y": 0.2368
+      },
+      {
+        "x": 0.1027,
+        "y": 0.2564
+      },
+      {
+        "x": 0.1134,
+        "y": 0.2725
+      },
+      {
+        "x": 0.121,
+        "y": 0.2897
+      },
+      {
+        "x": 0.1312,
+        "y": 0.3081
+      },
+      {
+        "x": 0.1446,
+        "y": 0.3254
+      },
+      {
+        "x": 0.1538,
+        "y": 0.3438
+      },
+      {
+        "x": 0.1652,
+        "y": 0.3605
+      },
+      {
+        "x": 0.1792,
+        "y": 0.3778
+      },
+      {
+        "x": 0.1878,
+        "y": 0.3944
+      },
+      {
+        "x": 0.1978,
+        "y": 0.4117
+      },
+      {
+        "x": 0.2083,
+        "y": 0.4277
+      },
+      {
+        "x": 0.2198,
+        "y": 0.445
+      },
+      {
+        "x": 0.2403,
+        "y": 0.4628
+      },
+      {
+        "x": 0.2598,
+        "y": 0.4801
+      },
+      {
+        "x": 0.2723,
+        "y": 0.4949
+      },
+      {
+        "x": 0.2878,
+        "y": 0.5122
+      },
+      {
+        "x": 0.2997,
+        "y": 0.5277
+      },
+      {
+        "x": 0.318,
+        "y": 0.5455
+      },
+      {
+        "x": 0.3327,
+        "y": 0.5628
+      },
+      {
+        "x": 0.3496,
+        "y": 0.5794
+      },
+      {
+        "x": 0.3606,
+        "y": 0.5979
+      },
+      {
+        "x": 0.3707,
+        "y": 0.6139
+      },
+      {
+        "x": 0.3957,
+        "y": 0.63
+      },
+      {
+        "x": 0.4168,
+        "y": 0.646
+      },
+      {
+        "x": 0.4289,
+        "y": 0.6633
+      },
+      {
+        "x": 0.4499,
+        "y": 0.6788
+      },
+      {
+        "x": 0.4707,
+        "y": 0.6966
+      },
+      {
+        "x": 0.4972,
+        "y": 0.7139
+      },
+      {
+        "x": 0.5197,
+        "y": 0.7293
+      },
+      {
+        "x": 0.5442,
+        "y": 0.7436
+      },
+      {
+        "x": 0.5678,
+        "y": 0.7591
+      },
+      {
+        "x": 0.5855,
+        "y": 0.7745
+      },
+      {
+        "x": 0.6074,
+        "y": 0.79
+      },
+      {
+        "x": 0.6314,
+        "y": 0.8043
+      },
+      {
+        "x": 0.6557,
+        "y": 0.8192
+      },
+      {
+        "x": 0.6776,
+        "y": 0.8346
+      },
+      {
+        "x": 0.6955,
+        "y": 0.8507
+      },
+      {
+        "x": 0.7179,
+        "y": 0.8656
+      },
+      {
+        "x": 0.7358,
+        "y": 0.8804
+      },
+      {
+        "x": 0.7555,
+        "y": 0.8965
+      },
+      {
+        "x": 0.7783,
+        "y": 0.9114
+      },
+      {
+        "x": 0.8054,
+        "y": 0.9268
+      },
+      {
+        "x": 0.837,
+        "y": 0.9417
+      },
+      {
+        "x": 0.8553,
+        "y": 0.9566
+      },
+      {
+        "x": 0.8954,
+        "y": 0.972
+      },
+      {
+        "x": 0.9331,
+        "y": 0.9863
+      },
+      {
+        "x": 1.0,
+        "y": 1.0
+      }
+    ],
+    "pr": [
+      {
+        "x": 0.0,
+        "y": 1.0
+      },
+      {
+        "x": 0.0518,
+        "y": 0.3466
+      },
+      {
+        "x": 0.0892,
+        "y": 0.2982
+      },
+      {
+        "x": 0.1243,
+        "y": 0.2768
+      },
+      {
+        "x": 0.1606,
+        "y": 0.2684
+      },
+      {
+        "x": 0.1904,
+        "y": 0.2544
+      },
+      {
+        "x": 0.2231,
+        "y": 0.2483
+      },
+      {
+        "x": 0.2558,
+        "y": 0.244
+      },
+      {
+        "x": 0.282,
+        "y": 0.2355
+      },
+      {
+        "x": 0.3087,
+        "y": 0.2291
+      },
+      {
+        "x": 0.3308,
+        "y": 0.221
+      },
+      {
+        "x": 0.3581,
+        "y": 0.2175
+      },
+      {
+        "x": 0.3819,
+        "y": 0.2127
+      },
+      {
+        "x": 0.4099,
+        "y": 0.2106
+      },
+      {
+        "x": 0.4331,
+        "y": 0.2066
+      },
+      {
+        "x": 0.4533,
+        "y": 0.2019
+      },
+      {
+        "x": 0.4676,
+        "y": 0.1952
+      },
+      {
+        "x": 0.4848,
+        "y": 0.1905
+      },
+      {
+        "x": 0.5045,
+        "y": 0.1872
+      },
+      {
+        "x": 0.5229,
+        "y": 0.1838
+      },
+      {
+        "x": 0.5396,
+        "y": 0.1802
+      },
+      {
+        "x": 0.5556,
+        "y": 0.1767
+      },
+      {
+        "x": 0.577,
+        "y": 0.1752
+      },
+      {
+        "x": 0.6014,
+        "y": 0.1747
+      },
+      {
+        "x": 0.6205,
+        "y": 0.1727
+      },
+      {
+        "x": 0.6312,
+        "y": 0.1686
+      },
+      {
+        "x": 0.6431,
+        "y": 0.1652
+      },
+      {
+        "x": 0.6645,
+        "y": 0.1644
+      },
+      {
+        "x": 0.6782,
+        "y": 0.1618
+      },
+      {
+        "x": 0.6924,
+        "y": 0.1595
+      },
+      {
+        "x": 0.7073,
+        "y": 0.1575
+      },
+      {
+        "x": 0.7162,
+        "y": 0.1543
+      },
+      {
+        "x": 0.7281,
+        "y": 0.152
+      },
+      {
+        "x": 0.7383,
+        "y": 0.1494
+      },
+      {
+        "x": 0.7472,
+        "y": 0.1468
+      },
+      {
+        "x": 0.7609,
+        "y": 0.1452
+      },
+      {
+        "x": 0.7769,
+        "y": 0.1441
+      },
+      {
+        "x": 0.7894,
+        "y": 0.1425
+      },
+      {
+        "x": 0.8007,
+        "y": 0.1407
+      },
+      {
+        "x": 0.8084,
+        "y": 0.1384
+      },
+      {
+        "x": 0.8227,
+        "y": 0.1374
+      },
+      {
+        "x": 0.8346,
+        "y": 0.1359
+      },
+      {
+        "x": 0.8489,
+        "y": 0.135
+      },
+      {
+        "x": 0.8614,
+        "y": 0.1338
+      },
+      {
+        "x": 0.8739,
+        "y": 0.1326
+      },
+      {
+        "x": 0.8894,
+        "y": 0.132
+      },
+      {
+        "x": 0.9018,
+        "y": 0.1309
+      },
+      {
+        "x": 0.9131,
+        "y": 0.1297
+      },
+      {
+        "x": 0.9227,
+        "y": 0.1283
+      },
+      {
+        "x": 0.9304,
+        "y": 0.1267
+      },
+      {
+        "x": 0.9405,
+        "y": 0.1256
+      },
+      {
+        "x": 0.9542,
+        "y": 0.1249
+      },
+      {
+        "x": 0.9637,
+        "y": 0.1237
+      },
+      {
+        "x": 0.9697,
+        "y": 0.1221
+      },
+      {
+        "x": 0.9786,
+        "y": 0.121
+      },
+      {
+        "x": 0.9833,
+        "y": 0.1193
+      },
+      {
+        "x": 0.9893,
+        "y": 0.1179
+      },
+      {
+        "x": 0.9941,
+        "y": 0.1164
+      },
+      {
+        "x": 0.997,
+        "y": 0.1147
+      },
+      {
+        "x": 1.0,
+        "y": 0.1131
+      }
+    ]
+  },
+  "class_distribution": {
+    "full": {
+      "negative": 88026,
+      "positive": 11314
+    },
+    "train": {
+      "negative": 61698,
+      "positive": 7915
+    },
+    "validation": {
+      "negative": 13150,
+      "positive": 1718
+    },
+    "test": {
+      "negative": 13178,
+      "positive": 1681
+    },
+    "train_after_smote": {
+      "negative": 61698,
+      "positive": 61698
+    }
+  },
+  "split": {
+    "train": 69613,
+    "validation": 14868,
+    "test": 14859,
+    "method": "Grouped by patient (GroupShuffleSplit)"
+  },
+  "global_shap": [
+    {
+      "feature": "number_inpatient",
+      "label": "Inpatient admissions in prior year",
+      "mean_abs_shap": 0.37519
+    },
+    {
+      "feature": "time_in_hospital",
+      "label": "Length of stay",
+      "mean_abs_shap": 0.34138
+    },
+    {
+      "feature": "discharge_disposition",
+      "label": "Discharge disposition",
+      "mean_abs_shap": 0.26663
+    },
+    {
+      "feature": "primary_diagnosis",
+      "label": "Primary diagnosis group (ICD-9)",
+      "mean_abs_shap": 0.26237
+    },
+    {
+      "feature": "num_procedures",
+      "label": "Procedures (non-lab) during encounter",
+      "mean_abs_shap": 0.25531
+    },
+    {
+      "feature": "age",
+      "label": "Age group (years)",
+      "mean_abs_shap": 0.2418
+    },
+    {
+      "feature": "gender",
+      "label": "Sex",
+      "mean_abs_shap": 0.22771
+    },
+    {
+      "feature": "number_diagnoses",
+      "label": "Number of diagnoses recorded",
+      "mean_abs_shap": 0.21065
+    },
+    {
+      "feature": "medication_change",
+      "label": "Diabetes medication changed",
+      "mean_abs_shap": 0.14422
+    },
+    {
+      "feature": "diabetes_medication",
+      "label": "Diabetes medication prescribed",
+      "mean_abs_shap": 0.1038
+    },
+    {
+      "feature": "insulin",
+      "label": "Insulin during encounter",
+      "mean_abs_shap": 0.09266
+    },
+    {
+      "feature": "A1Cresult",
+      "label": "HbA1c test result",
+      "mean_abs_shap": 0.08956
+    },
+    {
+      "feature": "number_outpatient",
+      "label": "Outpatient visits in prior year",
+      "mean_abs_shap": 0.06548
+    },
+    {
+      "feature": "admission_type",
+      "label": "Admission type",
+      "mean_abs_shap": 0.06474
+    },
+    {
+      "feature": "num_medications",
+      "label": "Distinct medications administered",
+      "mean_abs_shap": 0.06072
+    },
+    {
+      "feature": "admission_source",
+      "label": "Admission source",
+      "mean_abs_shap": 0.05822
+    },
+    {
+      "feature": "number_emergency",
+      "label": "Emergency visits in prior year",
+      "mean_abs_shap": 0.04174
+    },
+    {
+      "feature": "num_lab_procedures",
+      "label": "Lab tests during encounter",
+      "mean_abs_shap": 0.03511
+    },
+    {
+      "feature": "max_glu_serum",
+      "label": "Max serum glucose test",
+      "mean_abs_shap": 0.00533
+    }
+  ],
+  "n_records": 99340,
+  "n_features": 19,
+  "hyperparameters": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 5,
+    "n_estimators": 400,
+    "subsample": 0.9
+  },
+  "monotone_constraints": {
+    "number_inpatient": 1,
+    "number_emergency": 1
+  },
+  "missing_rate": {
+    "age": 0.0,
+    "gender": 0.0,
+    "admission_type": 0.0,
+    "admission_source": 0.0,
+    "discharge_disposition": 0.0,
+    "time_in_hospital": 0.0,
+    "num_lab_procedures": 0.0,
+    "num_procedures": 0.0,
+    "num_medications": 0.0,
+    "number_diagnoses": 0.0,
+    "number_outpatient": 0.0,
+    "number_emergency": 0.0,
+    "number_inpatient": 0.0,
+    "primary_diagnosis": 0.0,
+    "A1Cresult": 0.0,
+    "max_glu_serum": 0.0,
+    "insulin": 0.0,
+    "medication_change": 0.0,
+    "diabetes_medication": 0.0
+  },
+  "trained_at": "2026-10-03T15:00:01+00:00",
+  "training_seconds": 11.9,
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "shap": "0.47.2"
+  }
+}

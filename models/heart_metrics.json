@@ -1,0 +1,403 @@
+{
+  "task": "heart",
+  "name": "Heart Disease Risk",
+  "model": "XGBoost classifier + sigmoid calibration",
+  "decision_threshold": 0.219,
+  "high_risk_threshold": 0.6095,
+  "test": {
+    "n": 46,
+    "accuracy": 0.7391,
+    "precision": 0.6552,
+    "recall": 0.9048,
+    "f1": 0.76,
+    "roc_auc": 0.9295,
+    "pr_auc": 0.9293,
+    "prevalence": 0.4565,
+    "confusion_matrix": {
+      "tn": 15,
+      "fp": 10,
+      "fn": 2,
+      "tp": 19
+    }
+  },
+  "curves": {
+    "roc": [
+      {
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0476
+      },
+      {
+        "x": 0.0,
+        "y": 0.5714
+      },
+      {
+        "x": 0.04,
+        "y": 0.5714
+      },
+      {
+        "x": 0.04,
+        "y": 0.7143
+      },
+      {
+        "x": 0.08,
+        "y": 0.7143
+      },
+      {
+        "x": 0.08,
+        "y": 0.8095
+      },
+      {
+        "x": 0.12,
+        "y": 0.8095
+      },
+      {
+        "x": 0.12,
+        "y": 0.8571
+      },
+      {
+        "x": 0.28,
+        "y": 0.8571
+      },
+      {
+        "x": 0.28,
+        "y": 0.9048
+      },
+      {
+        "x": 0.4,
+        "y": 0.9048
+      },
+      {
+        "x": 0.4,
+        "y": 1.0
+      },
+      {
+        "x": 1.0,
+        "y": 1.0
+      }
+    ],
+    "pr": [
+      {
+        "x": 0.0,
+        "y": 1.0
+      },
+      {
+        "x": 0.0476,
+        "y": 1.0
+      },
+      {
+        "x": 0.0952,
+        "y": 1.0
+      },
+      {
+        "x": 0.1429,
+        "y": 1.0
+      },
+      {
+        "x": 0.1905,
+        "y": 1.0
+      },
+      {
+        "x": 0.2381,
+        "y": 1.0
+      },
+      {
+        "x": 0.2857,
+        "y": 1.0
+      },
+      {
+        "x": 0.3333,
+        "y": 1.0
+      },
+      {
+        "x": 0.381,
+        "y": 1.0
+      },
+      {
+        "x": 0.4286,
+        "y": 1.0
+      },
+      {
+        "x": 0.4762,
+        "y": 1.0
+      },
+      {
+        "x": 0.5238,
+        "y": 1.0
+      },
+      {
+        "x": 0.5714,
+        "y": 1.0
+      },
+      {
+        "x": 0.5714,
+        "y": 0.9231
+      },
+      {
+        "x": 0.619,
+        "y": 0.9286
+      },
+      {
+        "x": 0.6667,
+        "y": 0.9333
+      },
+      {
+        "x": 0.7143,
+        "y": 0.9375
+      },
+      {
+        "x": 0.7143,
+        "y": 0.8824
+      },
+      {
+        "x": 0.7619,
+        "y": 0.8889
+      },
+      {
+        "x": 0.8095,
+        "y": 0.8947
+      },
+      {
+        "x": 0.8095,
+        "y": 0.85
+      },
+      {
+        "x": 0.8571,
+        "y": 0.8571
+      },
+      {
+        "x": 0.8571,
+        "y": 0.8182
+      },
+      {
+        "x": 0.8571,
+        "y": 0.7826
+      },
+      {
+        "x": 0.8571,
+        "y": 0.75
+      },
+      {
+        "x": 0.8571,
+        "y": 0.72
+      },
+      {
+        "x": 0.9048,
+        "y": 0.7308
+      },
+      {
+        "x": 0.9048,
+        "y": 0.7037
+      },
+      {
+        "x": 0.9048,
+        "y": 0.6786
+      },
+      {
+        "x": 0.9048,
+        "y": 0.6552
+      },
+      {
+        "x": 0.9524,
+        "y": 0.6667
+      },
+      {
+        "x": 1.0,
+        "y": 0.6774
+      },
+      {
+        "x": 1.0,
+        "y": 0.6562
+      },
+      {
+        "x": 1.0,
+        "y": 0.6364
+      },
+      {
+        "x": 1.0,
+        "y": 0.6176
+      },
+      {
+        "x": 1.0,
+        "y": 0.6
+      },
+      {
+        "x": 1.0,
+        "y": 0.5833
+      },
+      {
+        "x": 1.0,
+        "y": 0.5676
+      },
+      {
+        "x": 1.0,
+        "y": 0.5526
+      },
+      {
+        "x": 1.0,
+        "y": 0.5385
+      },
+      {
+        "x": 1.0,
+        "y": 0.525
+      },
+      {
+        "x": 1.0,
+        "y": 0.5122
+      },
+      {
+        "x": 1.0,
+        "y": 0.5
+      },
+      {
+        "x": 1.0,
+        "y": 0.4884
+      },
+      {
+        "x": 1.0,
+        "y": 0.4773
+      },
+      {
+        "x": 1.0,
+        "y": 0.4667
+      },
+      {
+        "x": 1.0,
+        "y": 0.4565
+      }
+    ]
+  },
+  "class_distribution": {
+    "full": {
+      "negative": 164,
+      "positive": 139
+    },
+    "train": {
+      "negative": 115,
+      "positive": 97
+    },
+    "validation": {
+      "negative": 24,
+      "positive": 21
+    },
+    "test": {
+      "negative": 25,
+      "positive": 21
+    },
+    "train_after_smote": null
+  },
+  "split": {
+    "train": 212,
+    "validation": 45,
+    "test": 46,
+    "method": "Stratified random split"
+  },
+  "global_shap": [
+    {
+      "feature": "cp",
+      "label": "Chest pain type",
+      "mean_abs_shap": 1.13331
+    },
+    {
+      "feature": "ca",
+      "label": "Major vessels coloured by fluoroscopy",
+      "mean_abs_shap": 0.97323
+    },
+    {
+      "feature": "thal",
+      "label": "Thallium stress test",
+      "mean_abs_shap": 0.72368
+    },
+    {
+      "feature": "sex",
+      "label": "Sex",
+      "mean_abs_shap": 0.57588
+    },
+    {
+      "feature": "oldpeak",
+      "label": "ST depression induced by exercise",
+      "mean_abs_shap": 0.4639
+    },
+    {
+      "feature": "age",
+      "label": "Age",
+      "mean_abs_shap": 0.38462
+    },
+    {
+      "feature": "thalach",
+      "label": "Maximum heart rate achieved (exercise test)",
+      "mean_abs_shap": 0.27711
+    },
+    {
+      "feature": "restecg",
+      "label": "Resting ECG",
+      "mean_abs_shap": 0.25481
+    },
+    {
+      "feature": "chol",
+      "label": "Serum cholesterol",
+      "mean_abs_shap": 0.21887
+    },
+    {
+      "feature": "slope",
+      "label": "Slope of peak exercise ST segment",
+      "mean_abs_shap": 0.20781
+    },
+    {
+      "feature": "exang",
+      "label": "Exercise-induced angina",
+      "mean_abs_shap": 0.20633
+    },
+    {
+      "feature": "trestbps",
+      "label": "Resting systolic blood pressure",
+      "mean_abs_shap": 0.18085
+    },
+    {
+      "feature": "fbs",
+      "label": "Fasting blood sugar > 120 mg/dL",
+      "mean_abs_shap": 0.07599
+    }
+  ],
+  "n_records": 303,
+  "n_features": 13,
+  "hyperparameters": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "n_estimators": 200,
+    "subsample": 0.9
+  },
+  "monotone_constraints": {
+    "age": 1,
+    "oldpeak": 1,
+    "ca": 1,
+    "thalach": -1,
+    "exang": 1
+  },
+  "missing_rate": {
+    "age": 0.0,
+    "sex": 0.0,
+    "cp": 0.0,
+    "trestbps": 0.0,
+    "chol": 0.0,
+    "fbs": 0.0,
+    "restecg": 0.0,
+    "thalach": 0.0,
+    "exang": 0.0,
+    "oldpeak": 0.0,
+    "slope": 0.0,
+    "ca": 0.0132,
+    "thal": 0.0066
+  },
+  "trained_at": "2026-10-03T15:00:01+00:00",
+  "training_seconds": 0.2,
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "shap": "0.47.2"
+  }
+}
